@@ -1,0 +1,35 @@
+# Xcode per-user state
+**/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode build products and reports
+DerivedData/
+**/DerivedData/
+build/
+**/build/
+*.xcarchive/
+*.xcresult/
+*.app/
+*.dSYM/
+*.ipa
+*.hmap
+*.swiftsourceinfo
+
+# Swift Package Manager build output and checkouts
+.build/
+Packages/
+
+# macOS metadata
+.DS_Store
+
+# Local environment and signing credentials
+.env
+.env.*
+!.env.example
+*.mobileprovision
+*.p12
+*.p8
+*.key
+*.pem
